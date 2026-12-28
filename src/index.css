@@ -38,7 +38,8 @@ body {
 
 button,
 input,
-select {
+select,
+a.btn-primary {
   font: inherit;
 }
 
@@ -187,7 +188,8 @@ select {
 
 input:focus,
 select:focus,
-button:focus-visible {
+button:focus-visible,
+a.btn-primary:focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }
@@ -212,6 +214,12 @@ button:focus-visible {
   border-radius: 10px;
   padding: 10px 12px;
   cursor: pointer;
+}
+
+a.btn-primary {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
 }
 
 .chip.active,
@@ -356,23 +364,6 @@ button:focus-visible {
 footer {
   margin-top: 28px;
   font-size: 0.9rem;
-}
-
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(27, 36, 48, 0.45);
-  display: grid;
-  place-items: center;
-  padding: 20px;
-  z-index: 20;
-}
-
-.modal {
-  width: min(480px, 100%);
-  background: #fff;
-  border-radius: 16px;
-  padding: 24px;
 }
 
 @media (min-width: 800px) {

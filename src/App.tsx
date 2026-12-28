@@ -33,7 +33,6 @@ export default function App() {
   const [vatCategory, setVatCategory] = useState<VatCategory>('standard')
   const [productType, setProductType] = useState<ProductType>('industrial')
   const [origin, setOrigin] = useState<Origin>('EU')
-  const [proOpen, setProOpen] = useState(false)
 
   const t = copy[lang]
 
@@ -46,19 +45,6 @@ export default function App() {
       /* ignore quota / private mode */
     }
   }, [lang, t.documentTitle, t.htmlLang])
-
-  useEffect(() => {
-    if (!proOpen) {
-      return
-    }
-    function onKey(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
-        setProOpen(false)
-      }
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [proOpen])
 
   const result = useMemo(
     () =>
@@ -80,14 +66,6 @@ export default function App() {
       ...current,
       [code]: next > 0 ? next : current[code],
     }))
-  }
-
-  function openPro() {
-    if (PAYHIP_PRO_URL) {
-      window.open(PAYHIP_PRO_URL, '_blank', 'noopener,noreferrer')
-      return
-    }
-    setProOpen(true)
   }
 
   const carrierCopy = {
@@ -349,9 +327,14 @@ export default function App() {
           <p className="kicker">{t.proKicker}</p>
           <h2>{t.proTitle}</h2>
           <p>{t.proBody}</p>
-          <button type="button" className="btn-primary" onClick={openPro}>
+          <a
+            className="btn-primary"
+            href={PAYHIP_PRO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {t.proCta}
-          </button>
+          </a>
         </section>
 
         <section className="guide">
@@ -383,32 +366,6 @@ export default function App() {
         <p>{t.disclaimer}</p>
         <p>{t.footer}</p>
       </footer>
-
-      {proOpen ? (
-        <div
-          className="modal-backdrop"
-          role="presentation"
-          onClick={() => setProOpen(false)}
-        >
-          <div
-            className="modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="pro-modal-title"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <h2 id="pro-modal-title">{t.modalTitle}</h2>
-            <p>{t.modalBody}</p>
-            <button
-              type="button"
-              className="btn-primary"
-              onClick={() => setProOpen(false)}
-            >
-              {t.modalClose}
-            </button>
-          </div>
-        </div>
-      ) : null}
     </div>
   )
 }
