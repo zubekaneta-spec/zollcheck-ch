@@ -19,4 +19,4 @@ The Vite `base` is `/zollcheck-ch/`. Pushes to `main` run `.github/workflows/dep
 
 ## Pro kit checkout
 
-Set `PAYHIP_PRO_URL` in `src/config.ts` to the Payhip checkout URL. While it is empty, the Pro button opens a coming-soon dialog.
+`PAYHIP_PRO_URL` in `src/config.ts` points to the live Payhip checkout (`https://payhip.com/b/hQdHN`). The Pro CTA opens that URL in a new tab. Buyers get instant access to the CHF 7 Multi-Order Excel Calculator plus DE/EN Swiss Post & DHL Dispute Letter Templates.

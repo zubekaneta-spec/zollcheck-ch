@@ -64,15 +64,11 @@ export const copy = {
     savingsTitle: 'Spartipp',
     savingsBody:
       'Wenn die Verzollungsgebühr hoch ausfällt, kann eine Abholung in einem deutschen Grenz-Paketshop oder eine Sammelsendung über MeinEinkauf.ch günstiger sein als die direkte Zustellung in die Schweiz. Prüfen Sie Öffnungszeiten, Identitätsnachweis und die aktuellen Annahmebedingungen, bevor Sie umleiten.',
-    proKicker: 'Für wiederkehrende Importe',
-    proTitle: 'Pro Customs Breakdown & Dispute Kit (CHF 7)',
+    proKicker: 'Sofortiger digitaler Download',
+    proTitle: 'Multi-Order Excel-Rechner & Einsprache-Kit (CHF 7)',
     proBody:
-      'PDF- und CSV-Export der Berechnung plus Vorlagen, um eine unklare Verzollungsrechnung beim Zusteller nachzuvollziehen.',
-    proCta: 'Pro-Kit öffnen',
-    modalTitle: 'Pro PDF/CSV Export & Dispute Templates — Coming Soon',
-    modalBody:
-      'Der Export und die Einsprache-Vorlagen sind noch nicht freigeschaltet. Sobald der Checkout bereitsteht, führt diese Schaltfläche direkt zur Bezahlung. Die kostenlose Berechnung bleibt vollständig nutzbar.',
-    modalClose: 'Schliessen',
+      'Sofortiger Zugang zum Multi-Order Excel-Rechner für mehrere Sendungen sowie zu den Einsprache-Vorlagen auf Deutsch und Englisch für Die Post und DHL. Einmalzahlung CHF 7.',
+    proCta: 'Pro-Kit kaufen — CHF 7',
     guideTitle: 'Praxisleitfaden: Paket in die Schweiz 2026',
     guide: [
       {
@@ -186,15 +182,11 @@ export const copy = {
     savingsTitle: 'Savings tip',
     savingsBody:
       'When carrier fees are high, pickup at a German border parcel shop or a consolidated shipment via MeinEinkauf.ch can cost less than direct delivery into Switzerland. Check opening hours, ID requirements, and current acceptance rules before redirecting a parcel.',
-    proKicker: 'For repeat imports',
-    proTitle: 'Pro Customs Breakdown & Dispute Kit (CHF 7)',
+    proKicker: 'Instant digital download',
+    proTitle: 'Multi-Order Excel Calculator & Dispute Kit (CHF 7)',
     proBody:
-      'PDF and CSV export of the calculation, plus templates to query an unclear carrier clearance invoice.',
-    proCta: 'Open Pro kit',
-    modalTitle: 'Pro PDF/CSV Export & Dispute Templates — Coming Soon',
-    modalBody:
-      'Export and dispute templates are not on sale yet. When checkout is ready, this button will open payment directly. The free calculator stays fully usable.',
-    modalClose: 'Close',
+      'Instant access to the CHF 7 Multi-Order Excel Calculator plus DE/EN Swiss Post & DHL Dispute Letter Templates.',
+    proCta: 'Buy Pro kit — CHF 7',
     guideTitle: 'Practical guide: parcels into Switzerland in 2026',
     guide: [
       {
